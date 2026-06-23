@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Staff Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2>SmartAdmin</h2>
+
+        <ul>
+            <li class="active">Overview</li>
+            <li>My Timetable</li>
+            <li>Attendance</li>
+            <li>Grades & Reports</li>
+            <li>Assignments</li>
+            <li>Leave Requests</li>
+            <li>Resources</li>
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+
+        <div class="header">
+            <h1>Overview</h1>
+        </div>
+
+        <!-- Cards -->
+        <div class="cards">
+            <div class="card">
+                <h3>My Classes</h3>
+                <h2>3</h2>
+            </div>
+
+            <div class="card">
+                <h3>Attendance</h3>
+                <h2>98%</h2>
+            </div>
+
+            <div class="card">
+                <h3>Students</h3>
+                <h2>105</h2>
+            </div>
+
+            <div class="card">
+                <h3>Assignments</h3>
+                <h2>23</h2>
+            </div>
+        </div>
+        
+
+        <!-- Content Section -->
+        <div class="content">
+            <div class="box">
+                <h3>Class Attendance</h3>
+                <canvas id="attendanceChart"></canvas>
+            </div>
+
+            <div class="box">
+                <h3>Upcoming Classes</h3>
+
+                <p>Data Structures - 9:00 AM</p>
+                <hr>
+
+                <p>Web Development - 11:00 AM</p>
+                <hr>
+
+                <p>Database Systems - 1:30 PM</p>
+                <hr>
+
+                <p>Computer Networks - 3:30 PM</p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+<!-- Recent Announcements -->
+<div class="announcements">
+    <h3>Recent Announcements</h3>
+
+    <div class="announcement">
+        <strong>Staff Meeting</strong>
+        <p>Monthly staff meeting on May 20 at 10:00 AM.</p>
+    </div>
+
+    <div class="announcement">
+        <strong>New Assignment Posted</strong>
+        <p>Database Systems assignment has been uploaded.</p>
+    </div>
+
+    <div class="announcement">
+        <strong>Holiday Notice</strong>
+        <p>The college will remain closed on May 26.</p>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
